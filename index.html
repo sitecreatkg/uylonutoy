@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Үйлөнүү той — чакыруу</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+<div id="cover">
+  <div class="cv-top">Сиздерге кат</div>
+  <div class="env">
+    <div class="eb"></div>
+    <div class="letter">
+      <div class="tag" style="font-size:10px">Чакыруу</div>
+      <h1 class="serif" style="font-size:30px;margin:12px 0 6px">Үйлөнүү той</h1>
+      <p class="nm serif" style="font-size:24px"><span id="cNames"></span></p>
+      <div class="dia" style="margin:12px 0">◆ ◆ ◆</div>
+      <div class="date" id="cDate" style="font-size:11px"></div>
+    </div>
+    <div class="ef"></div>
+    <div class="flap"></div>
+    <div class="seal"><span id="sealT"></span></div>
+  </div>
+  <div class="tap">Катты ачуу үчүн басыңыз</div>
+</div>
+<section class="hero">
+  <div class="frame rv"><div>
+    <div class="tag">Сиздерди чакырабыз</div>
+    <h1 class="serif">Үйлөнүү той</h1>
+    <p class="nm serif"><span id="groom"></span><i>&amp;</i><span id="bride"></span></p>
+    <div class="dia">◆ ◆ ◆</div>
+    <div class="date" id="dateShort"></div>
+  </div></div>
+  <div class="hint">ТӨМӨН КАРАЙ ↓</div>
+  <button id="music" type="button" aria-label="Музыка" title="Музыка">♪</button>
+</section>
+
+<section class="rv">
+  <h2 class="serif">Кымбаттуу меймандар!</h2>
+  <p>Жашоодогу эң бактылуу күндөрдүн бири — үй-бүлө куруу кубанычын сиздер менен бөлүшкүбүз келет. Ушул ыйык күнү жаныбызда болуп, бизге бата бериңиздер.</p>
+  <div class="dia">◆</div>
+  <p class="serif" style="font-style:italic;font-size:24px;color:var(--gold2)" id="hosts"></p>
+</section>
+
+<section class="rv">
+  <h2 class="serif">Той кечеси</h2>
+  <div class="cards">
+    <div class="card"><small>Датасы</small><b class="serif" id="dateLong"></b></div>
+    <div class="card"><small>Орду</small><b class="serif" id="venue"></b><p style="margin:8px 0 0;color:var(--mute);font-size:14px" id="address"></p></div>
+  </div>
+  <a class="btn" id="map" target="_blank" rel="noopener">2ГИС картадан көрүү</a>
+</section>
+
+<section class="rv">
+  <h2 class="serif">Тойго чейин</h2>
+  <div class="count">
+    <div><b class="serif" id="d">0</b><span>күн</span></div>
+    <div><b class="serif" id="h">0</b><span>саат</span></div>
+    <div><b class="serif" id="m">0</b><span>мүнөт</span></div>
+    <div><b class="serif" id="s">0</b><span>сек</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="serif" style="font-size:22px;color:var(--gold);letter-spacing:.1em;margin-bottom:8px">S C</div>
+  САЙТ ЖАСАТУУ · @SITECREATORKG
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
